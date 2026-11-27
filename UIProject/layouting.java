@@ -56,8 +56,10 @@ public class layouting {
             // Kotak Kanan Atas: Tes JTextArea + JLabel
             JPanel topRightPanel = new JPanel(new BorderLayout(6, 6));
             topRightPanel.setBorder(BorderFactory.createTitledBorder("Area Atas"));
+            
             JLabel topLabel = new JLabel("Tes Label - Input Catatan:");
             JTextArea topTextArea = new JTextArea();
+            
             topTextArea.setLineWrap(true);
             topTextArea.setWrapStyleWord(true);
             topRightPanel.add(topLabel, BorderLayout.NORTH);
@@ -66,6 +68,7 @@ public class layouting {
             // Kotak Kanan Bawah: Tes JTextArea + JButton
             JPanel bottomRightPanel = new JPanel(new BorderLayout(6, 6));
             bottomRightPanel.setBorder(BorderFactory.createTitledBorder("Area Bawah"));
+            
             JTextArea bottomTextArea = new JTextArea();
             bottomTextArea.setLineWrap(true);
             bottomTextArea.setWrapStyleWord(true);
